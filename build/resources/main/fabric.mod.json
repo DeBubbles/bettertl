@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "bettertl",
+  "version": "0.1",
+  "name": "BetterTL",
+  "authors": ["Bubbles"],
+  "contact": {},
+  "icon": "assets/bettertl/icon.png",
+  "license": "MIT",
+  "description": "Deelt coördinaten via [TL], maakt klikbare waypoints met richtingspijl. Client-side; werkt op 1.21.x.",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "me.bubbles.bettertl.client.BetterTLDataGenerator"
+    ],
+    "client": [
+      "me.bubbles.bettertl.client.BetterTLClient"
+    ],
+    "main": [
+      "me.bubbles.bettertl.BetterTL"
+    ]
+  },
+  "mixins": [
+    "bettertl.mixins.json",
+    {
+      "config": "bettertl.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "java": ">=21",
+    "fabricloader": ">=0.17.1",
+    "fabric-api": "*",
+    "minecraft": ">=1.21 <1.22"
+  }
+}

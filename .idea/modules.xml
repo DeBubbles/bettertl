@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/BetterTL.client.iml" filepath="$PROJECT_DIR$/.idea/modules/BetterTL.client.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/BetterTL.main.iml" filepath="$PROJECT_DIR$/.idea/modules/BetterTL.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/BetterTL.test.iml" filepath="$PROJECT_DIR$/.idea/modules/BetterTL.test.iml" />
+    </modules>
+  </component>
+</project>
